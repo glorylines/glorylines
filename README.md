@@ -1,5 +1,8 @@
-<h1 align="left">Hi there! 👋 My name <a href="https://github.com/glorylines">Ainura</a></h1>
-<h3 align="left">💻 I'm a beginner frontend developer 🚀 </h3>
+<h1 align="left">
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=000000&width=435&lines=Hi+there!+%F0%9F%91%8B+My+name+Ainura" />
+</h1>
+<p align="left">💻 I'm a beginner frontend developer 🚀</p>
+
 
 ---
 
